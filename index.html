@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoFlow - 智能会议流</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        .container {
+            padding: 2rem;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        h1 { margin-bottom: 1rem; color: #fff; }
+        .status { font-size: 1.2rem; opacity: 0.8; margin-top: 1rem; }
+        .loading-dots { display: inline-block; }
+        .loading-dots::after { content: '...'; animation: blink 1.4s infinite both; }
+        @keyframes blink {
+            0%, 100% { content: '.'; }
+            50% { content: '..'; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 EchoFlow 启动中</h1>
+        <p class="status">正在初始化智能内核 <span class="loading-dots"></span></p>
+        <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.6;">
+            *注：此为演示页面，核心功能请参见 GitHub 文档说明
+        </p>
+    </div>
+</body>
+</html>
